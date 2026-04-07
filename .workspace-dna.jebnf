@@ -1,0 +1,32 @@
+# OlympusFabric Workspace DNA (jeBNF-MPH)
+workspace_name = "OlympusFabric"
+
+  Item 0  "LICENSE" 6cd1a00ed465f494f31375e8d8c2ccc585b8b4acee4ba0110ba8fbe2dc4d1adc 1313
+  Item 1 .md "README.md" ae6f40f3ffb26998b7b2d71b5d5da25c0c4b10fa4f37cb24c7af72033ecc9546 1384
+  Domain ".gemini" {
+    Item 2 .jebnf "mission.jebnf" 6ad9c484e1f2ba3fb8b6b67b5ffee75e049764f90406c86a4adb24282a42d353 375
+  }
+  Domain "C0100-Config" {
+    Item 3  "settings" e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0
+  }
+  Domain "C0200-Execution" {
+    Item 4  "runners" e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0
+  }
+  Domain "C0400-Artifacts" {
+    Item 5  "build-out" e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0
+  }
+  Domain "C0500-Agent-Out" {
+    Item 6  "results" e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0
+  }
+  Domain "C0700-System-Work" {
+    Item 7  "Logs100" e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0
+  }
+  Domain "C0990-Scratch" {
+    Item 8  "temp" e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0
+    Item 9 .ebnf "test.ebnf" eaf54a424fc9f8fbdeb9e74dd7979b4e984d947e5229ddb2a16a8fe5d070bb9c 116
+  }
+  Domain "KnowledgeAnchor" {
+    Item 10  "ADR" e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0
+    Item 11  "Blueprints" e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0
+    Item 12  "Tasks" e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0
+  }

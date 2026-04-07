@@ -1,0 +1,5 @@
+::Sovereign::Fabric::Identity::v1
+URI "silo://30INFR/30INFR-Base"
+Label "30INFR Base"
+Silo "30INFR"
+Workspace "30INFR-Base"
